@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Elite Graphics Ltd.</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+
+  <style>
+    
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <div class="brand">
+      <img src="images/pages/page_1.png" alt="brand">
+      <div>
+        <div style="font-size:18px">Elite Graphics Ltd.</div>
+        <div style="font-size:12px;color:var(--muted)">Expect excellence</div>
+      </div>
+    </div>
+    <nav>
+      <button class="hamburger" onclick="toggleMenu()">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a><br>
+        <a href="about.html">About</a><br>
+        <a href="services.html">Services</a><br>
+        <a href="gallery.html">Gallery</a><br>
+        <a href="contact.html">Contact</a><br>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<script>
+function toggleMenu(){
+  var m = document.getElementById('mobileMenu');
+  if(!m) return;
+  if(m.classList.contains('show')) m.classList.remove('show'); 
+  else m.classList.add('show');
+}
+</script>
+
+<!-- ✅ SOCIAL ICONS SECTION -->
+<div class="social-icons">
+  <a href="https://www.facebook.com" target="_blank" title="Facebook">
+    <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2v-3h2v-2.3c0-2 1.2-3.1 3-3.1 .9 0 1.8.1 1.8.1v2h-1c-1 0-1.3.6-1.3 1.2V12h2.3l-.4 3h-1.9v7A10 10 0 0 0 22 12"/></svg>
+  </a>
+  <a href="https://wa.me/211956205367" target="_blank" title="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M20 3.9A11.8 11.8 0 0 0 12.1 1 11.8 11.8 0 0 0 1 12.1C1 15 2 17.8 4 20.1L3 23l3-1a12 12 0 1 0 14-18.1zM12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18zm4.2-6.3c-.2-.1-1.3-.6-1.5-.7s-.3-.1-.4.1c-.1.2-.5.7-.6.8s-.2.2-.4.1a7 7 0 0 1-3.2-1.9A7 7 0 0 1 8.2 11c-.1-.2 0-.3.1-.4l.6-.8.1-.3-.1-.3-.7-1.7c-.2-.5-.5-.5-.7-.5H7c-.2 0-.4.1-.6.3A2 2 0 0 0 6 9.3c0 3.2 2.7 6.8 6.1 7.7.7.2 1.2.3 1.6.2.5-.1 1.3-.5 1.5-1s.2-.9.2-1-.1-.1-.2-.2z"/></svg>
+  </a>
+  <a href="mailto:eliteltd.ss@gmail.com" title="Email">
+    <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v1l10 6 10-6V6a2 2 0 0 0-2-2zm0 4-8 4.7L4 8v10h16V8z"/></svg>
+  </a>
+  <a href="https://instagram.com" target="_blank" title="Instagram">
+    <svg viewBox="0 0 24 24"><path d="M7 2C4 2 2 4 2 7v10c0 3 2 5 5 5h10c3 0 5-2 5-5V7c0-3-2-5-5-5H7zm10 2c2 0 3 1 3 3v10c0 2-1 3-3 3H7c-2 0-3-1-3-3V7c0-2 1-3 3-3h10zm-5 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm5.5-.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>
+  </a>
+  <a href="https://twitter.com" target="_blank" title="Twitter">
+    <svg viewBox="0 0 24 24"><path d="M22 5.8c-.8.3-1.7.6-2.6.7a4.5 4.5 0 0 0 2-2.5c-.9.6-1.9 1-3 1.2A4.5 4.5 0 0 0 12 9a12.8 12.8 0 0 1-9-4.5 4.5 4.5 0 0 0 1.4 6A4.4 4.4 0 0 1 3 10v.1A4.5 4.5 0 0 0 7.5 14a4.4 4.4 0 0 1-2 .1A4.5 4.5 0 0 0 9.5 17a9 9 0 0 1-6.6 2A12.8 12.8 0 0 0 22 5.8z"/></svg>
+  </a>
+  <a href="https://youtube.com" target="_blank" title="YouTube">
+    <svg viewBox="0 0 24 24"><path d="M10 15V9l5.5 3-5.5 3zM21.8 7s-.2-1.5-.8-2.2A3.2 3.2 0 0 0 18.8 4C16 3.8 12 3.8 12 3.8h0s-4 0-6.8.2A3.2 3.2 0 0 0 3 4.8 5.5 5.5 0 0 0 2.2 7 35 35 0 0 0 2 12a35 35 0 0 0 .2 5c.2.7.5 1.4 1 2a3.2 3.2 0 0 0 2.2.8c2.8.2 6.8.2 6.8.2s4 0 6.8-.2a3.2 3.2 0 0 0 2.2-.8 5.5 5.5 0 0 0 .8-2.2A35 35 0 0 0 22 12a35 35 0 0 0-.2-5z"/></svg>
+  </a>
+</div>
+
+<!-- MAIN CONTACT BODY -->
+<main class="container">
+  <h2>Contact</h2>
+  <div class="card" style="display:flex;gap:18px;flex-wrap:wrap">
+    <div style="flex:1;min-width:240px">
+      <h4>Office</h4>
+      <p>Nimra Talata, Juba South Sudan</p>
+      <p>Phone: +211 956 205 367<br> +211 926 777 767</p>
+
+      <!-- UPDATED EMAIL -->
+      <p>Email: <a href="mailto:eliteltd.ss@gmail.com">eliteltd.ss@gmail.com</a></p>
+    </div>
+
+    <div style="flex:1;min-width:240px">
+      <h4>Send us a message</h4>
+      <form>
+        <label>Name</label><br>
+        <input type="text" placeholder="Your name" style="width: 100%; padding: 8px;margin: 6px 0; border-radius: 6px; border: 1px solid #ddd;"><br>
+
+        <label>Message</label><br>
+        <textarea placeholder="How can we help?" style="width: 100%; padding: 8px;margin: 6px 0; border-radius: 6px; border: 1px solid #ddd;" rows="6"></textarea><br>
+
+        <button type="button" style="padding:10px 16px;border-radius:8px;border:0;background:var(--accent);color:#fff">
+          Send
+        </button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+      <div>
+        <strong>Elite Graphics Ltd.</strong><br>
+        Nimra Talata, Juba South Sudan<br>
+        +211 956 205 367 | +211 926 777 767<br>
+        Email: <a href="mailto:eliteltd.ss@gmail.com">eliteltd.ss@gmail.com</a>
+      </div>
+      <div style="text-align:right">
+        © Elite Graphics Ltd. — Expect excellence
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

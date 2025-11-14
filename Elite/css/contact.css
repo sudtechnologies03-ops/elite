@@ -1,0 +1,29 @@
+/* Contact page overrides */
+/* Social icons row */
+    .social-icons {
+      display: flex;
+      gap: 18px;
+      justify-content: center;
+      align-items: center;
+      margin: 20px auto;
+      padding: 10px 0;
+    }
+    .social-icons a {
+      width: 36px;
+      height: 36px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      background: #f5f5f5;
+      transition: 0.2s;
+    }
+    .social-icons a:hover {
+      background: #e2e2e2;
+      transform: translateY(-2px);
+    }
+    .social-icons svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--dark);
+    }

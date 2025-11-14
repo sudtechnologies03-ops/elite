@@ -1,0 +1,149 @@
+/* About page overrides */
+
+/* ===== SLIDESHOW ===== */
+.about-slideshow {
+  width: 100%;
+  position: relative;
+  margin-bottom: 40px;
+}
+.about-slideshow img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.slide {
+  display: none;
+  position: relative;
+}
+.slide-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  background: rgba(0,0,0,0.4);
+  padding: 12px 16px;
+  border-radius: 6px;
+  max-width: 80%;
+}
+.fade {
+  animation: fadeEffect 1s;
+}
+@keyframes fadeEffect {
+  from {opacity: .4;} 
+  to {opacity: 1;}
+}
+
+/* ===== TEAM ===== */
+.team-section h2 {
+  margin-bottom: 4px;
+}
+.team-member {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+  align-items: center;
+}
+.team-member img {
+  width: 110px;
+  height: 110px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* ===== CERTIFICATIONS & PARTNERS ===== */
+.cert-section h2 {
+  margin-top: 6px;
+}
+.cert-gallery {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 0; /* remove space between items */
+  padding-bottom: 10px;
+  scrollbar-width: none;
+}
+
+.cert-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.cert-item {
+  flex: 0 0 100%;          /* each item takes full screen width */
+  scroll-snap-align: start;
+  text-align: center;
+  padding: 10px 0;         /* small padding */
+}
+
+.cert-item img {
+  width: 95%;              /* leave small margins */
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: auto;
+}
+
+.cert-item p {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+
+/* ===== CEO SECTION ===== */
+.ceo-section {
+  margin-top: 6px;
+}
+.ceo-card {
+  text-align: center;
+}
+.ceo-card img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.ceo-card p {
+  margin-top: 16px;
+  font-size: 1rem;
+  color: var(--dark);
+}
+
+.about-slideshow {
+  margin-bottom: 0px !important;
+}
+
+/* reduce the top margin ONLY for this page’s main content */
+main.container {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+
+
+
+
+/* ===== LARGE SCREENS (Laptop / Desktop) ===== */
+@media (min-width: 800px) {
+
+  .cert-gallery {
+    display: flex;
+    overflow: visible;         /* disable swipe */
+    gap: 18px;                 /* spacing between items */
+    scroll-snap-type: none;    /* no snapping on desktop */
+    flex-wrap: wrap;           /* allow wrapping if needed */
+  }
+
+  .cert-item {
+    flex: 0 0 calc(33.3% - 18px);   /* 3 items in a row */
+    max-width: calc(33.3% - 18px);
+    scroll-snap-align: none;
+    text-align: center;
+  }
+
+  .cert-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+}

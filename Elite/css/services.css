@@ -1,0 +1,46 @@
+/* Services page overrides */
+
+
+/* Swipeable gallery inside cards */
+.gallery-container {
+  width: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  display: flex;
+}
+
+.gallery {
+  display: flex;
+  gap: 4px;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  max-height: 240px;
+  flex: 0 0 100%;
+  object-fit: contain; /* ensures no crop or squish */
+  scroll-snap-align: start;
+  border-radius: 8px;
+}
+
+/* Hide scrollbar for mobile aesthetics */
+.gallery-container::-webkit-scrollbar {
+  display: none;
+}
+.gallery-container {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Card adjustments */
+.card {
+  overflow: hidden;
+}
+.card h4 {
+  margin-top: 10px;
+}
+.card p {
+  margin-top: 4px;
+  color: var(--muted);
+}

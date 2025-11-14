@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Elite Graphics Ltd. - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <div class="brand">
+      <img src="images/pages/page_1.png" alt="brand">
+      <div>
+        <div style="font-size:18px">Elite Graphics Ltd.</div>
+        <div style="font-size:12px;color:var(--muted)">Expect excellence</div>
+      </div>
+    </div>
+    <nav>
+      <button class="hamburger" onclick="toggleMenu()">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a><br>
+        <a href="about.html">About</a><br>
+        <a href="services.html">Services</a><br>
+        <a href="gallery.html">Gallery</a><br>
+        <a href="contact.html">Contact</a><br>
+      </div>
+    </nav>
+  </div>
+</header>
+<script>
+function toggleMenu(){
+  var m = document.getElementById('mobileMenu');
+  if(!m) return;
+  if(m.classList.contains('show')) m.classList.remove('show'); else m.classList.add('show');
+}
+</script>
+
+<main class="container">
+  <section class="hero">
+    <div class="left">
+      
+      <div class="me">
+      <h1>Elite Graphics Ltd.</h1>
+      <p class="muted">"Expect excellence" — A 100% South Sudanese-owned creative design, printing and supplies company.</p>
+      </div>
+
+      <div class="card" style="margin-top:12px">
+        <h3>Our Mission</h3>
+        <p>To equip our clients with high quality products and services while maintaining honesty, integrity and providing excellent customer service.</p>
+      </div>
+      <div class="services">
+        <div class="card">
+          <h4>Printing</h4>
+          <p>Digital, Offset and Large Format printing for banners, billboards, posters and more.</p>
+        </div>
+        <div class="card">
+          <h4>Branding</h4>
+          <p>Promotional items, uniforms, screen printing, sublimation and embroidery.</p>
+        </div>
+        <div class="card">
+          <h4>Office Supplies</h4>
+          <p>Stationery, furniture and general merchandise.</p>
+        </div>
+      </div>
+    </div>
+    <div class="right">
+      <img src="images/pages/page_1.png" alt="profile page" style="width:100%;max-width:460px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.08)">
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+      <div>
+        <strong>Elite Graphics Ltd.</strong><br>
+        Nimra Talata, Juba South Sudan<br>
+        +211 956 205 367 | +211 926 777 767<br>
+        eliteltd.ss@gmail.com
+      </div>
+      <div style="text-align:right">
+        © Elite Graphics Ltd. — Expect excellence
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

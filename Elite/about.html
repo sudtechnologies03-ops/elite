@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About — Elite Graphics Ltd.</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <div class="brand">
+      <img src="images/pages/page_1.png" alt="brand">
+      <div>
+        <div style="font-size:18px">Elite Graphics Ltd.</div>
+        <div style="font-size:12px;color:var(--muted)">Expect excellence</div>
+      </div>
+    </div>
+    <nav>
+      <button class="hamburger" onclick="toggleMenu()">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a><br>
+        <a href="about.html">About</a><br>
+        <a href="services.html">Services</a><br>
+        <a href="gallery.html">Gallery</a><br>
+        <a href="contact.html">Contact</a><br>
+      </div>
+    </nav>
+  </div>
+</header>
+<script>
+function toggleMenu(){
+  var m = document.getElementById('mobileMenu');
+  if(!m) return;
+  if(m.classList.contains('show')) m.classList.remove('show'); else m.classList.add('show');
+}
+</script>
+<!-- ===== SLIDESHOW SECTION (AUTO-SWIPE EVERY 5 SECONDS) ===== -->
+<div class="about-slideshow">
+  <div class="slide fade" data-index="0">
+    <img src="images/about/brand.jpg" alt="">
+    <div class="slide-caption">
+      <h2>Why We Started</h2>
+      <p>We began with a vision to transform branding and printing services in South Sudan.</p>
+    </div>
+  </div>
+
+  <div class="slide fade" data-index="1">
+    <img src="images/about/service.jpg" alt="">
+    <div class="slide-caption">
+      <h2>Our Services</h2>
+      <p>Providing quality printing, branding, design, and supply solutions tailored to your needs.</p>
+    </div>
+  </div>
+
+  <div class="slide fade" data-index="2">
+    <img src="images/about/start.png" alt="">
+    <div class="slide-caption">
+      <h2>How We Started</h2>
+      <p>A small creative studio that grew into a trusted national printing company.</p>
+    </div>
+  </div>
+</div>
+
+
+<main class="container">
+  <section class="card">
+    <h2>About Elite Graphics Ltd.</h2>
+    <p>Elite Graphics Ltd. is a 100% South Sudanese-owned and operated company with a lot of experience
+      in many different service and product offerings. We will provide guidance through our experience in
+      the industry. Our aim is to focus on your needs and we offer each clent a dedicated client service team to help you throughout
+      the development and building of your brand. <br>
+      Through our angled approach, we can create the brand identity you require and build your brand awareness through
+      the countless services and products we offer. put your brand in our hands and we will show you the way forward.
+    </p>
+    <p>
+      Elite Graphics Ltd. offers you services helping you to establish your market presence.
+      we understand the importance of making a good impression and the value creativity can add in transforming your
+      company's corporate image into a powerful punch.
+    </p>
+    <h3>Vision</h3>
+    <p>
+      To be the leading specialized in creative design, printing, arts & general 
+      supplies in major urban centers.
+    </p>
+
+    <h3>Mission</h3>
+    <p>
+      To equip our clients with high quality products and services while maintaining honesty, 
+      integrity and providing excellent customer service.
+    </p>
+    <h3>Values</h3>
+    <ul>
+      <li>Honesty & Integrity</li>
+      <li>Excellent Customer Service</li>
+      <li>Quality Production</li>
+    </ul>
+  </section>
+
+  <!-- ===== TEAM SECTION ===== -->
+<section class="container team-section">
+  <h2>Our Team</h2>
+
+  <div class="team-member">
+    <img src="images/team/duku.jpg" alt="">
+    <div>
+      <h4>Duku Movans — Director</h4>
+      <p>Oversees all operations and ensures client satisfaction through quality service delivery.</p>
+    </div>
+  </div>
+
+  <div class="team-member">
+    <img src="images/team/kenyi.jpg" alt="">
+    <div>
+      <h4>Kenyi Dillon — Production Manager</h4>
+      <p>Manages printing, branding, and production workflow to guarantee excellence.</p>
+    </div>
+  </div>
+
+  <div class="team-member">
+    <img src="images/team/jo.jpg" alt="">
+    <div>
+      <h4>Loguya Joel — Designer</h4>
+      <p>Lead creative designer responsible for branding and visual identity projects.</p>
+    </div>
+  </div>
+
+  <div class="team-member">
+    <img src="images/team/savi.jpg" alt="">
+    <div>
+      <h4>Uncol Savior — Designer</h4>
+      <p>Creative designer responsible for branding and visual identity projects.</p>
+    </div>
+  </div>
+
+  <div class="team-member">
+    <img src="images/team/tai.jpg" alt="">
+    <div>
+      <h4>Logburu Alex — Art Designer</h4>
+      <p>Creative designer responsible for branding and visual identity projects, signposts etc.</p>
+    </div>
+  </div>
+
+  <div class="team-member">
+    <img src="images/team/juru.jpg" alt="">
+    <div>
+      <h4>Grace Jesse — Finance Officer</h4>
+      <p>Handles financial management, procurement, and administrative tasks.</p>
+    </div>
+  </div>
+
+  <div class="team-member">
+    <img src="images/team/suka.jpg" alt="">
+    <div>
+      <h4>Suka Alex — Marketing Lead</h4>
+      <p>Promotes brand awareness and builds strong client relationships.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CERTIFICATIONS & PARTNERSHIPS ===== -->
+<section class="container cert-section">
+  <h2>Certifications & Partnerships</h2>
+
+  <div class="cert-gallery">
+    <div class="cert-item">
+      <img src="images/embedded/corpo.png" alt="">
+      <p>Incorporation Certification. With the ministry of Justice & Constitutional affairs</p>
+    </div>
+
+    <div class="cert-item">
+      <img src="images/embedded/tax.png" alt="">
+      <p>We are also registered with the ministry of Finance & Economical Planning National Directorate of Taxation</p>
+    </div>
+
+    <div class="cert-item">
+      <img src="images/embedded/member.png" alt="">
+      <p>Certified member of the South Sudan Chamber of Commerce, Industry and Agriculture.</p>
+    </div>
+
+    <div class="cert-item">
+      <img src="images/embedded/licence.png" alt="">
+      <p>We are as well licenced to operate under the Ministry of Finance and Public Service, Directorate of Commerce & supply.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CEO MESSAGE ===== -->
+<section class="container ceo-section">
+  <h2>The CEO, Duku Movans</h2>
+  <div class="ceo-card">
+    <img src="images/team/duku.jpg" alt="CEO">
+    <p>
+      “At Elite Graphics Ltd., our mission has always been to deliver exceptional branding and printing 
+      solutions with integrity and creativity. We thank our clients for trusting us on this journey 
+      and we remain committed to excellence in every service we provide.”
+    </p>
+  </div>
+</section>
+
+</main>
+
+<script>
+let slideIndex = 0;
+showSlides();
+
+function showSlides() {
+  let slides = document.querySelectorAll(".about-slideshow .slide");
+  slides.forEach(s => s.style.display = "none");
+
+  slideIndex++;
+  if (slideIndex > slides.length) { slideIndex = 1; }
+
+  slides[slideIndex - 1].style.display = "block";
+  setTimeout(showSlides, 3000); // 3 seconds
+}
+</script>
+
+
+<footer class="footer">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+      <div>
+        <strong>Elite Graphics Ltd.</strong><br>
+        Nimra Talata, Juba South Sudan<br>
+        +211 956 205 367 | +211 926 777 767<br>
+        eliteltd.ss@gmail.com
+      </div>
+      <div style="text-align:right">
+        © Elite Graphics Ltd. — Expect excellence
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
